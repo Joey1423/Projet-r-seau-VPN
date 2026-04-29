@@ -59,7 +59,7 @@ Résumé :
 
 Voir : [Démonstration de connexion réussie.md](D%C3%A9monstration%20de%20connexion%20r%C3%A9ussie.md)
 
-![Vidéo de démonstration](video demo 1.MP4)
+![Vidéo de démonstration](img-3225_c2hVplc2.mp4)
 
 Résumé :
 - Vidéo montrant une connexion VPN réussie
